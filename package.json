@@ -1,0 +1,9 @@
+{
+  "name": "anka-os-racer",
+  "version": "4.5.0",
+  "description": "AnkaOS 4.5 Racer Edition (Electron + Chromium + Python VFS)",
+  "main": "electron/main.js",
+  "allowScripts": {
+    "electron@45.7.0": true
+  }
+}

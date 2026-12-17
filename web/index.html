@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AnkaOS 4.5 Racer Edition</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="desktop">
+    <div id="wallpaper"></div>
+    <div id="scrim"></div>
+
+    <!-- Desktop Shortcuts -->
+    <div id="shortcut-grid"></div>
+
+    <!-- Telemetry Widget (Top Right) -->
+    <div id="telemetry-widget" class="glass-card">
+      <div class="tw-header">
+        <span class="tw-title">ANKA TELEMETRİ</span>
+        <span id="tw-mode" class="tw-badge">STANDART</span>
+      </div>
+      <div class="tw-gauges">
+        <div class="gauge-box">
+          <svg viewBox="0 0 80 80" class="gauge-svg">
+            <circle cx="40" cy="40" r="32" class="gauge-bg" />
+            <circle cx="40" cy="40" r="32" id="cpu-arc" class="gauge-fill" />
+          </svg>
+          <div class="gauge-val"><span id="cpu-pct">--%</span><small>CPU</small></div>
+        </div>
+        <div class="gauge-box">
+          <svg viewBox="0 0 80 80" class="gauge-svg">
+            <circle cx="40" cy="40" r="32" class="gauge-bg" />
+            <circle cx="40" cy="40" r="32" id="ram-arc" class="gauge-fill ram" />
+          </svg>
+          <div class="gauge-val"><span id="ram-pct">--%</span><small>RAM</small></div>
+        </div>
+      </div>
+      <div class="tw-stats">
+        <div><span>FPS</span><strong id="tw-fps">60 Hz</strong></div>
+        <div><span>Bellek</span><strong id="tw-mem">-- MB</strong></div>
+        <div><span>Pencere</span><strong id="tw-procs">0</strong></div>
+      </div>
+      <button id="tw-turbo-btn" class="turbo-btn">⚡ Turbo Modu Aç</button>
+    </div>
+
+    <!-- Windows Layer -->
+    <div id="windows-layer"></div>
+
+    <!-- Start Menu -->
+    <div id="start-menu" class="glass-card hidden">
+      <div class="sm-top">
+        <div class="sm-brand">ANKA<span>OS</span> 4.5</div>
+        <input id="start-search" type="text" placeholder="Uygulama ara..." />
+      </div>
+      <div id="start-apps" class="sm-grid"></div>
+      <div class="sm-footer">
+        <span>Racer Edition • Cross-Platform</span>
+        <button id="start-turbo-btn" class="mini-accent-btn">⚡ Turbo</button>
+      </div>
+    </div>
+
+    <!-- Taskbar -->
+    <div id="taskbar">
+      <button id="start-btn" class="tb-start">
+        <span class="anka-dot"></span> ANKA
+      </button>
+      <div id="tb-windows"></div>
+      <div class="tb-tray">
+        <button id="tb-turbo-btn" class="tray-pill" title="Turbo Modu">⚡</button>
+        <div id="tb-clock" class="tray-clock">
+          <span id="clock-time">00:00</span>
+          <small id="clock-date">01.01.2026</small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
